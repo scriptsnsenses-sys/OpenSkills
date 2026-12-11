@@ -6,12 +6,15 @@
 ![AI Skills](https://img.shields.io/badge/Focus-AI%20Agent%20Skills-6554C0?style=for-the-badge)
 ![Markdown](https://img.shields.io/badge/Format-Markdown-2563eb?style=for-the-badge)
 ![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)
+![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)
 
 OpenSkills is an open-source collection of carefully engineered skill files that help AI assistants approach specialized work with greater structure, discipline, and consistency.
 
 Instead of relying on short, generic prompts, OpenSkills provides detailed operating specifications: professional roles, decision frameworks, workflows, domain standards, failure-handling guidance, and quality gates.
 
 > **The goal isn't to give an AI more instructions. It's to give it a better way to work.**
+
+📖 **New to OpenSkills?** Start with the [User Manual](how-to-use.md) for setup, integration, configuration, and usage instructions.
 
 ---
 
@@ -22,6 +25,7 @@ Instead of relying on short, generic prompts, OpenSkills provides detailed opera
 - [Skill collection](#skill-collection)
 - [Design principles](#design-principles)
 - [Getting started](#getting-started)
+- [User manual](#user-manual)
 - [Using a skill](#using-a-skill)
 - [Creating a new skill](#creating-a-new-skill)
 - [Quality standards](#quality-standards)
@@ -116,6 +120,22 @@ OpenSkills uses Markdown so skill files can be read, reviewed, versioned, and ad
 ### Compatibility
 
 Markdown is the source format, but AI products load skills differently. Some support dedicated skill directories or reusable instruction files; others allow a skill to be attached or included in the conversation. Follow the documentation for the AI tool you use. Do not assume that a skill automatically installs itself or that every platform supports the same features.
+
+## User manual
+
+The **[OpenSkills User Manual](how-to-use.md)** provides a more detailed guide to setting up and using the collection.
+
+It covers:
+
+- Importing OpenSkills into an AI assistant.
+- Reading the central skill instructions.
+- Understanding the skill architecture.
+- Configuring skills for different AI environments.
+- Selecting and activating relevant skills.
+- Updating the collection.
+- Troubleshooting common integration issues.
+
+If you're integrating OpenSkills for the first time, read the manual before configuring your environment.
 
 ## Using a skill
 
@@ -214,7 +234,9 @@ These are areas of interest, not promises of delivery or statements that the cor
 
 ## License
 
-OpenSkills is intended to be an open-source project. **A license has not been specified in this draft.** Before publishing the repository, add a recognized open-source license in a `LICENSE` file and update this section with its name and terms. Until a license is added, users should not assume that they have permission to copy, modify, or redistribute the project.
+OpenSkills is licensed under the **Apache License 2.0**. You may use, modify, and distribute the project under the terms of this license.
+
+See the [LICENSE](LICENSE) file for the full license text.
 
 ---
 
