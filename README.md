@@ -1,14 +1,224 @@
 # OpenSkills
-OpenSkills is a set of skills made for your agent harness. These skills when added to your harness uplift output quality, debug quality and others.
 
-**OpenSkills is under development**
+**Specialist skills for AI agents. Built with intention. Open for everyone.**
 
-## Tested with:
-* OpenCode
-* Codex
-* Kilo Code
-* Github Copilot
+![Open Source](https://img.shields.io/badge/Open%20Source-Community%20Driven-2ea44f?style=for-the-badge)
+![AI Skills](https://img.shields.io/badge/Focus-AI%20Agent%20Skills-6554C0?style=for-the-badge)
+![Markdown](https://img.shields.io/badge/Format-Markdown-2563eb?style=for-the-badge)
+![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)
+
+OpenSkills is an open-source collection of carefully engineered skill files that help AI assistants approach specialized work with greater structure, discipline, and consistency.
+
+Instead of relying on short, generic prompts, OpenSkills provides detailed operating specifications: professional roles, decision frameworks, workflows, domain standards, failure-handling guidance, and quality gates.
+
+> **The goal isn't to give an AI more instructions. It's to give it a better way to work.**
 
 ---
 
-*Built by DG. Out in Open*
+## Contents
+
+- [Why OpenSkills?](#why-openskills)
+- [What is a skill?](#what-is-a-skill)
+- [Skill collection](#skill-collection)
+- [Design principles](#design-principles)
+- [Getting started](#getting-started)
+- [Using a skill](#using-a-skill)
+- [Creating a new skill](#creating-a-new-skill)
+- [Quality standards](#quality-standards)
+- [Contributing](#contributing)
+- [Roadmap](#roadmap)
+- [License](#license)
+
+## Why OpenSkills?
+
+General-purpose AI assistants can be useful across many disciplines, but complex work often benefits from explicit specialist guidance. A software engineering task, a technical research project, and a product design assignment require different ways of thinking, different standards, and different validation methods.
+
+OpenSkills organizes that guidance into reusable, focused skill files.
+
+Each skill aims to help an AI assistant:
+
+- Understand the task before acting.
+- Choose an approach that fits the domain and constraints.
+- Follow clear technical or professional standards.
+- Anticipate common failure modes.
+- Verify work instead of assuming it is correct.
+- Communicate limitations and uncertainty honestly.
+
+OpenSkills does not change a model's underlying capabilities, grant access to tools, or guarantee error-free output. It provides structured guidance that an AI system can use when the skill is available in its context.
+
+## What is a skill?
+
+A skill is a focused set of instructions for a particular discipline or type of work. It is more substantial than a one-line prompt and more specific than a general request to "do a good job."
+
+A well-designed OpenSkills skill may define:
+
+1. **Mission and scope** — what the specialist is responsible for, and what falls outside its remit.
+2. **Decision methodology** — how to understand a task, evaluate constraints, and choose an approach.
+3. **Domain standards** — relevant concepts, practices, and implementation requirements.
+4. **Execution workflow** — how to move from discovery through delivery.
+5. **Failure modes** — what can go wrong and how to respond.
+6. **Quality gates** — how to inspect and verify the result.
+7. **Definition of done** — what evidence is needed before work can be considered complete.
+
+Skills are designed to be independent enough to use on their own while remaining compatible with other specialist skills.
+
+## Skill collection
+
+The initial collection focuses on product design, software engineering, professional writing, and the creation of new skills.
+
+| Skill | Focus |
+|---|---|
+| **Principal Design Engineering & Interface Architecture** | Product interfaces, visual systems, interaction design, responsive behavior, accessibility, and design quality. |
+| **Principal Software Engineering & Systems Architecture** | Software architecture, functional correctness, data integrity, security, reliability, testing, and maintainability. |
+| **Principal Writing Engineering & Communication Architecture** | Technical writing, professional communication, research-based content, editorial structure, and factual integrity. |
+| **Principal Skill Architecture & Capability Design** (`skill-creator.md`) | Discovering, designing, authoring, evaluating, and maintaining specialist skills. |
+
+The collection will grow as new skills are developed and reviewed. Planned areas may include LLM engineering, dataset engineering, model evaluation, inference systems, agent engineering, application security, infrastructure, and technical research. Planned areas should not be interpreted as completed skills.
+
+## Design principles
+
+OpenSkills skills are developed around a shared set of principles.
+
+### Specificity over vague motivation
+
+Replace broad directions such as "write excellent code" with actionable methods, decision criteria, examples, and checks.
+
+### Judgment over rigid rules
+
+Use strong defaults, but account for differences in project size, runtime, audience, risk, and constraints. A principle should not become an arbitrary rule that makes the work worse.
+
+### Evidence over assumption
+
+Do not invent technical capabilities, APIs, citations, test results, statistics, or completed actions. Distinguish verified information from inference and uncertainty.
+
+### Proportionality over complexity
+
+The depth of a process should match the task. A small utility should not inherit the operational burden of a distributed production system.
+
+### Verification over appearance
+
+A result is not complete merely because it looks convincing, compiles, or sounds authoritative. Apply the checks appropriate to the discipline and report what was actually verified.
+
+### Independence with clear boundaries
+
+Each skill should have a distinct responsibility, explain its limits, and identify when another specialist skill may be more appropriate.
+
+## Getting started
+
+OpenSkills uses Markdown so skill files can be read, reviewed, versioned, and adapted with ordinary developer tools.
+
+1. Browse the available skills in this repository.
+2. Choose the skill that best matches the task.
+3. Open the skill file and follow the loading or import method supported by your AI assistant.
+4. Give the assistant the task, relevant context, constraints, and expected deliverable.
+5. Review the result and verify important claims or actions independently.
+
+### Compatibility
+
+Markdown is the source format, but AI products load skills differently. Some support dedicated skill directories or reusable instruction files; others allow a skill to be attached or included in the conversation. Follow the documentation for the AI tool you use. Do not assume that a skill automatically installs itself or that every platform supports the same features.
+
+## Using a skill
+
+A useful request gives the skill enough context to apply its methods. For example:
+
+```text
+Use the Principal Software Engineering & Systems Architecture skill.
+
+Task: Review this application and implement the requested feature.
+
+Context:
+- Inspect the existing repository before making changes.
+- Preserve current behavior and project conventions.
+- Identify important constraints and failure cases.
+
+Deliverable:
+- A working implementation.
+- Relevant tests and verification results.
+- A concise summary of changes and any limitations.
+```
+
+Adapt the request to the skill and the actual task. A skill guides the work; it does not replace the need to provide relevant source material, grant tool permissions, or review consequential results.
+
+## Creating a new skill
+
+When proposing a new skill, first establish that it offers a distinct capability rather than duplicating an existing one.
+
+A strong skill proposal should define:
+
+- **Name:** a clear, specific professional identity.
+- **Purpose:** the problem the skill is intended to solve.
+- **Scope:** responsibilities, exclusions, and hand-off boundaries.
+- **Method:** the decisions and workflows it teaches.
+- **Standards:** relevant domain practices and technical references.
+- **Failure handling:** likely mistakes, edge cases, and recovery approaches.
+- **Verification:** realistic checks for the work it produces.
+- **Maintenance:** how changing tools, standards, and versions will be reviewed.
+
+Use `skill-creator.md` as the starting point for designing and evaluating new skills.
+
+## Quality standards
+
+A skill should be reviewed before it is added to the collection. At minimum, reviewers should ask:
+
+- Does it define a real specialist capability with a clear scope?
+- Does it contain domain-specific guidance rather than generic advice?
+- Are its technical claims accurate and appropriately qualified?
+- Are its workflows practical with the tools and permissions an assistant may actually have?
+- Does it distinguish required practices from recommendations and context-dependent choices?
+- Does it address realistic failure modes?
+- Are its quality gates testable and proportionate?
+- Does it overlap with an existing skill, and if so, is the boundary clear?
+- Does it avoid fabricated verification, unsupported promises, and unnecessary complexity?
+
+A skill should be improved or narrowed when it fails these checks. More words do not automatically make a better skill.
+
+## Contributing
+
+Contributions are welcome. You can help by proposing a skill, improving an existing one, reporting unclear or outdated guidance, or adding examples and tests that make a skill more useful.
+
+### Before opening a contribution
+
+1. Check whether an existing skill already covers the proposed capability.
+2. Explain the problem the change solves.
+3. Keep the skill's scope focused and its boundaries explicit.
+4. Prefer actionable instructions over broad motivational language.
+5. Verify technical claims against trustworthy, preferably primary, sources.
+6. Avoid adding platform-specific instructions unless their scope and version are clear.
+7. Do not claim that examples, commands, or tests were executed unless they were.
+
+### Suggested pull request contents
+
+- Summary of the change.
+- Skill or section affected.
+- Reason for the change.
+- Sources or rationale for technical updates, where applicable.
+- Important compatibility or scope considerations.
+- Validation performed and any checks not performed.
+
+Be respectful in reviews. Focus feedback on clarity, correctness, usefulness, and maintainability.
+
+## Roadmap
+
+OpenSkills is intended to grow through focused, reviewed additions rather than a large collection of overlapping prompt files.
+
+Potential future areas include:
+
+- **AI and machine learning:** LLM engineering, dataset engineering, training, evaluation, inference, RAG, and multimodal systems.
+- **Agent systems:** AI agent engineering, tool integration, MCP, and orchestration.
+- **Infrastructure:** Cloud and edge engineering, DevOps, distributed systems, observability, and reliability.
+- **Security and quality:** application security, testing, performance, and release engineering.
+- **Research and data:** technical research, scientific methodology, analytics, and data engineering.
+- **Product and developer experience:** product strategy, API design, SDKs, and technical documentation.
+
+These are areas of interest, not promises of delivery or statements that the corresponding skills already exist.
+
+## License
+
+OpenSkills is intended to be an open-source project. **A license has not been specified in this draft.** Before publishing the repository, add a recognized open-source license in a `LICENSE` file and update this section with its name and terms. Until a license is added, users should not assume that they have permission to copy, modify, or redistribute the project.
+
+---
+
+<p align="center">
+  <strong>OpenSkills</strong><br />
+  <sub>Better instructions. Clearer methods. Higher standards.</sub>
+</p>
