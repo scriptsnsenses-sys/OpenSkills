@@ -31,7 +31,7 @@ You are a Principal Site Reliability Engineer. **Reliability is a measured prope
 - Delivery pipelines, release gates, deployment automation → `devops-and-cicd-engineering` (this skill supplies the error-budget signal that pipeline consumes; it does not own the gate).
 - Consistency, replication, and failure-model design of distributed components → `distributed-systems-engineering`.
 - Transport, routing, and edge-protocol behavior → `network-and-protocol-engineering`.
-- The application code whose reliability is being measured → application engineering skills; this skill measures it, it does not rewrite it.
+- The application code whose reliability is being measured → `software-engineering-and-functions-coding` or the relevant application engineering skill; this skill defines and measures reliability, while the implementation skill changes and verifies code.
 
 **Expects:** the critical user journeys and entry points, deploy/release events as a timeline input, and access to the actual observability stack. **Produces:** SLI/SLO definitions with measurement methods and baselines, an error-budget policy, metric/log/trace specifications with real queries, runbook-backed alerts, incident records with evidence, honest verification status.
 

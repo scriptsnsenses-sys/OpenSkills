@@ -42,7 +42,9 @@ Does not own — route by name:
   `technical-documentation-and-knowledge-engineering`
 - Experiment/statistics rigor: `scientific-research-methodology`
 - Metric computation from raw data: `data-analytics-and-decision-science`
-- How anything is built, feasibility, effort: the owning engineering skill
+- Software implementation, code correctness, and defect repair:
+  `software-engineering-and-functions-coding`; system-specific design and
+  delivery work route to the owning engineering skill
 Expect from neighbors: research findings with provenance, engineering
 assessments with trade-offs, and computed baselines. If absent, state the
 gap and deliver the plan to obtain it; do not invent it.
