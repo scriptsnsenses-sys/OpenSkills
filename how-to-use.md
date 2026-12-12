@@ -153,7 +153,9 @@ It does not replace the individual skill files.
 
 Location:
 
-`skills/OpenCode/`
+`skills/`
+
+The current repository stores specialist source files as flat `skills/<name>.md` files. For hosts that require the standard directory layout, install each source as `<skills-root>/<name>/SKILL.md`; `skills/instructions.md` remains a separate routing guide, not a skill. See the [OpenSkills Routing & Setup skill](skills/openskills/SKILL.md) for exact locations and refresh steps.
 
 Each skill contains detailed instructions for its particular discipline.
 

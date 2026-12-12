@@ -65,6 +65,7 @@ If a request is ambiguous between two skills, use the user’s intended delivera
 | [Technical Documentation & Knowledge Engineering](technical-documentation-and-knowledge-engineering.md) | Creating or repairing READMEs, tutorials, how-to guides, references, ADRs, information architecture, or documentation freshness and automation. |
 | [Writing](writing.md) | Drafting, rewriting, or polishing prose, messages, articles, proposals, guides, specifications, or other publishable communication. |
 | [Skill Creator](skill-creator.md) | Creating, auditing, revising, consolidating, or validating reusable skill files and skill-library architecture. |
+| [OpenSkills Routing & Setup](openskills/SKILL.md) | Routing ambiguous or cross-domain work, installing the collection in OpenCode, Codex, Kilo Code, or ZCode, or troubleshooting skill discovery. |
 
 ## Common boundaries and handoffs
 
