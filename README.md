@@ -68,16 +68,81 @@ Skills are designed to be independent enough to use on their own while remaining
 
 ## Skill collection
 
-The initial collection focuses on product design, software engineering, professional writing, and the creation of new skills.
+OpenSkills brings together **32 specialist skills** across software engineering, AI and machine learning, infrastructure, research, data, product strategy, and professional communication.
 
-| Skill | Focus |
-|---|---|
-| **Principal Design Engineering & Interface Architecture** | Product interfaces, visual systems, interaction design, responsive behavior, accessibility, and design quality. |
-| **Principal Software Engineering & Systems Architecture** | Software architecture, functional correctness, data integrity, security, reliability, testing, and maintainability. |
-| **Principal Writing Engineering & Communication Architecture** | Technical writing, professional communication, research-based content, editorial structure, and factual integrity. |
-| **Principal Skill Architecture & Capability Design** (`skill-creator.md`) | Discovering, designing, authoring, evaluating, and maintaining specialist skills. |
+Each skill has a defined area of responsibility, with the collection's central routing instructions helping AI agents identify the right specialist for a task.
 
-The collection will grow as new skills are developed and reviewed. Planned areas may include LLM engineering, dataset engineering, model evaluation, inference systems, agent engineering, application security, infrastructure, and technical research. Planned areas should not be interpreted as completed skills.
+### AI & Machine Learning
+
+| # | Skill | Focus |
+|---:|---|---|
+| 1 | **AI Agent Engineering** | Agent architectures, autonomous workflows, planning, execution, and agent reliability. |
+| 2 | **AI Safety, Alignment & Evaluation** | AI safety practices, alignment considerations, risk assessment, and behavioral evaluation. |
+| 3 | **AI Training & Fine-Tuning Engineering** | Model training, fine-tuning strategies, optimization, and training workflows. |
+| 4 | **Context & Prompt Engineering** | Context management, prompt design, instruction hierarchy, and context optimization. |
+| 5 | **Inference & Model Serving Engineering** | Model deployment, inference optimization, serving infrastructure, and throughput. |
+| 6 | **MCP & Tool Integration Engineering** | Model Context Protocol, tool interfaces, integrations, and external capabilities. |
+| 7 | **Model Evaluation & Benchmarking Engineering** | Evaluation methodology, benchmarks, performance measurement, and model comparisons. |
+| 8 | **Multimodal AI Engineering** | Systems involving text, images, audio, video, and multimodal model workflows. |
+| 9 | **Principal LLM Engineering** | Large language model architecture, engineering decisions, and end-to-end LLM systems. |
+| 10 | **RAG & Knowledge Systems Engineering** | Retrieval-augmented generation, knowledge pipelines, indexing, and retrieval quality. |
+
+### Software Engineering & Infrastructure
+
+| # | Skill | Focus |
+|---:|---|---|
+| 11 | **API & Integration Engineering** | API architecture, interface contracts, integrations, and service interoperability. |
+| 12 | **Application Security Engineering** | Application security, threat modeling, secure development, and vulnerability prevention. |
+| 13 | **Cloudflare & Edge Engineering** | Cloudflare services, edge computing, serverless architectures, and distributed edge applications. |
+| 14 | **Database & Storage Engineering** | Database architecture, data modeling, storage systems, and data integrity. |
+| 15 | **Developer Experience & SDK Engineering** | SDK design, developer-facing interfaces, API usability, and integration experience. |
+| 16 | **Developer Tooling & CLI Engineering** | Command-line applications, developer utilities, tooling architecture, and workflows. |
+| 17 | **DevOps & CI/CD Engineering** | Build pipelines, automation, continuous integration, delivery, and release workflows. |
+| 18 | **Distributed Systems Engineering** | Distributed architectures, coordination, consistency, scalability, and fault tolerance. |
+| 19 | **Network & Protocol Engineering** | Networking fundamentals, communication protocols, and network architecture. |
+| 20 | **Site Reliability Engineering** | Reliability, observability, incident management, service health, and operational excellence. |
+| 21 | **Software Engineering & Functions Coding** | Software implementation, functional correctness, debugging, testing, and maintainable code. |
+| 22 | **UI Design** | Interface design, visual systems, interaction patterns, accessibility, and responsive experiences. |
+| 23 | **Workflow Automation & Orchestration Engineering** | Workflow design, orchestration, automation systems, and multi-step execution. |
+
+### Data & Analytics
+
+| # | Skill | Focus |
+|---:|---|---|
+| 24 | **Data Analytics & Decision Science** | Analytical methods, metrics, business intelligence, and evidence-based decisions. |
+| 25 | **Data Engineering & Pipeline Architecture** | Data infrastructure, ETL/ELT pipelines, transformations, and data architecture. |
+| 26 | **Dataset Engineering** | Dataset creation, curation, preprocessing, quality control, and dataset management. |
+
+### Research, Product & Communication
+
+| # | Skill | Focus |
+|---:|---|---|
+| 27 | **Principal Technical Research** | Technical investigation, source evaluation, comparative research, and evidence synthesis. |
+| 28 | **Product Management & Technical Strategy** | Product direction, requirements, prioritization, technical strategy, and trade-off analysis. |
+| 29 | **Scientific Research Methodology** | Research design, hypotheses, experimental methods, and scientific rigor. |
+| 30 | **Technical Documentation & Knowledge Engineering** | Technical documentation, knowledge organization, information architecture, and documentation systems. |
+| 31 | **Writing** | Professional writing, communication, editorial quality, structure, and clarity. |
+
+### Skill Architecture & Meta-Engineering
+
+| # | Skill | Focus |
+|---:|---|---|
+| 32 | **Skill Creator** | Designing, authoring, evaluating, and maintaining high-quality specialist skills. |
+
+### Skill discovery and routing
+
+The central [`skills/instructions.md`](skills/instructions.md) file acts as the collection's routing guide.
+
+It helps AI agents:
+
+- Identify which specialist skill owns the requested deliverable.
+- Select the smallest relevant set of skills for a task.
+- Understand skill responsibilities, boundaries, and handoffs.
+- Follow the selected skill's workflow and output requirements.
+- Combine specialist skills when a task genuinely crosses domains.
+- Verify results and communicate limitations honestly.
+
+Individual skill files provide the detailed execution guidance. The routing instructions help determine when and how to use them.
 
 ## Design principles
 
